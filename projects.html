@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Projects | Shivam Parmar</title>
+<meta name="description" content="All verified web development projects by Shivam Parmar, including live production platforms at Sahajanand Technologies Pvt. Ltd., internal automation tools, and personal builds.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,700&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<nav id="nav"><a class="lg" href="./" aria-label="Shivam Parmar, home">Shivam Parmar</a>
+<ul><li><a href="about">About</a></li><li><a href="skills">Skills</a></li><li><a class="on" href="projects" aria-current="page">Work</a></li><li><a href="experience">Experience</a></li><li><a href="education">Education</a></li><li><a href="contact">Contact</a></li></ul>
+<button id="mb" type="button" aria-expanded="false" aria-controls="mn">Menu</button></nav>
+<div id="mn" aria-hidden="true"><a href="about">About</a><a href="skills">Skills</a><a href="projects" aria-current="page">Work</a><a href="experience">Experience</a><a href="education">Education</a><a href="contact">Contact</a></div>
+<main id="main">
+<section class="pg-hero" data-bg="#F6F5F0" data-fg="#14213D"><div class="w">
+<a class="pg-back" href="work"><svg class="lucide" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg> Back to portfolio</a>
+<h1 class="pg-title" data-split>All projects</h1>
+<div class="pg-head-row">
+<p class="mut">A live company production quotation platform, a live personal web app, an internal batch-automation tool, and a personal charitable trust website.</p>
+<div class="flt" role="group" aria-label="Filter projects by category">
+<button type="button" class="on" data-filter="all" aria-pressed="true">All (4)</button>
+<button type="button" data-filter="production" aria-pressed="false">Production (1)</button>
+<button type="button" data-filter="automation" aria-pressed="false">Automation (1)</button>
+<button type="button" data-filter="personal" aria-pressed="false">Personal (2)</button>
+</div></div></div></section>
+
+<section id="all-projects" class="dk pg-cta" data-bg="#14213D" data-fg="#F6F5F0"><div class="w">
+<div class="pg-list">
+
+<article id="stpl3d" class="pcard" data-cat="production">
+<div>
+<div class="pcard-meta"><span class="pcard-badge">Live production</span><span class="mut">Sahajanand Technologies Pvt. Ltd.</span></div>
+<h2>STPL3D Instant Quotation Platform</h2>
+<p class="pcard-desc mut">Developed for Sahajanand Technologies Pvt. Ltd. Handled the complete UI design and full-stack development.</p>
+<ul class="pcard-points">
+<li>Browser-based STEP, STL and OBJ parsing with an interactive Three.js and occt-import-js 3D CAD viewer.</li>
+<li>Real-time volume and dimension calculation feeding INR pricing for SLA, SLM and FDM materials with GST and infill logic.</li>
+<li>PHP and MySQL admin portal with role-based access, Chart.js analytics, Excel and PDF quote exports, CSRF protection, rate limiting and secure uploads.</li>
+</ul>
+<div class="ch"><span>HTML5</span><span>CSS3</span><span>JavaScript ES6+</span><span>Three.js</span><span>occt-import-js</span><span>Chart.js</span><span>PHP</span><span>MySQL</span></div>
+<a class="bt f" href="https://quote.stpl3d.com" target="_blank" rel="noopener">Visit quote.stpl3d.com <svg class="lucide" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+</div>
+<div class="pcard-frame"><div class="mb"><i></i><i></i><i></i><span>quote.stpl3d.com</span></div><div class="bd"><div><b>STPL3D Quote</b><small>Interactive 3D CAD &amp; instant pricing</small></div></div><span class="cap">Illustrative frame, not a screenshot.</span></div>
+</article>
+
+<article id="sticky-notes" class="pcard" data-cat="personal">
+<div>
+<div class="pcard-meta"><span class="pcard-badge">Live personal website</span><span class="mut">Independent project</span></div>
+<h2>Aesthetic Sticky Notes</h2>
+<p class="pcard-desc mut">Built a responsive, zero-dependency browser sticky-notes app (HTML, CSS, JS) focused on smooth spatial interaction and offline persistence.</p>
+<ul class="pcard-points">
+<li>Pointer Events drag-and-drop and ResizeObserver boundary clamping.</li>
+<li>10 themes, local file import/export, and localStorage auto-save.</li>
+<li>100/100/100 Lighthouse Accessibility, Best Practices, and SEO scores.</li>
+</ul>
+<div class="ch"><span>HTML5</span><span>CSS3</span><span>JavaScript ES6+</span><span>Pointer Events</span><span>ResizeObserver</span><span>localStorage</span></div>
+<a class="bt f" href="https://get-sticky-notes.netlify.app/" target="_blank" rel="noopener">Visit get-sticky-notes.netlify.app <svg class="lucide" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+</div>
+<div class="pcard-frame"><div class="mb"><i></i><i></i><i></i><span>get-sticky-notes.netlify.app</span></div><div class="bd"><div><b>Aesthetic Sticky Notes</b><small>Zero-dependency app · 10 themes · 100/100/100 Lighthouse</small></div></div><span class="cap">Illustrative frame, not a screenshot.</span></div>
+</article>
+
+<article id="bulk-id-card-generator" class="pcard" data-cat="automation">
+<div>
+<div class="pcard-meta"><span class="pcard-badge">Internal automation</span><span class="mut">Sahajanand Technologies Pvt. Ltd.</span></div>
+<h2>Bulk ID Card Generator</h2>
+<p class="pcard-desc mut">An internal STPL automation tool that turns an Excel sheet into print-ready employee ID cards.</p>
+<ul class="pcard-points">
+<li>Automated Excel spreadsheet processing using PhpSpreadsheet.</li>
+<li>Bulk ID card generation with automated photo placement and multi-page PDF exports at about 50 employees per batch.</li>
+</ul>
+<div class="ch"><span>PHP</span><span>FPDF</span><span>PhpSpreadsheet</span><span>HTML5</span><span>CSS3</span></div>
+</div>
+<div class="pcard-frame"><div class="mb"><i></i><i></i><i></i><span>internal-id-generator</span></div><div class="bd"><div><b>Bulk ID Cards</b><small>~50 employees per batch · Multi-page PDF export</small></div></div><span class="cap">Internal company tool (no public URL).</span></div>
+</article>
+
+<article id="charitable-trust-website" class="pcard" data-cat="personal">
+<div>
+<div class="pcard-meta"><span class="pcard-badge">Personal build</span><span class="mut">Independent project</span></div>
+<h2>Charitable Trust Website</h2>
+<p class="pcard-desc mut">A personal project: a responsive multi-page website built for a charitable trust.</p>
+<ul class="pcard-points">
+<li>Responsive multi-page layout with multi-language support.</li>
+<li>Donation modal, UPI QR payment integration, and an admin content dashboard backed by PHP and MySQL.</li>
+</ul>
+<div class="ch"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>PHP</span><span>MySQL</span></div>
+</div>
+<div class="pcard-frame"><div class="mb"><i></i><i></i><i></i><span>charitable-trust</span></div><div class="bd"><div><b>Charitable Trust</b><small>Donation modal · UPI QR · Multi-language</small></div></div><span class="cap">Illustrative frame, not a screenshot.</span></div>
+</article>
+
+</div>
+
+<div class="pg-cta-box" style="margin-top:clamp(56px,8vw,110px);padding-top:clamp(40px,6vw,72px);border-top:1px solid #ffffff2e">
+<div><span class="lb">Next</span><h2 data-split>Let’s build something good.</h2></div>
+<div class="cta"><a class="bt f" href="contact">Contact Me <svg class="lucide" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a><a class="bt" href="./">Back to portfolio <svg class="lucide" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a></div>
+</div>
+</div>
+<footer><div class="w"><span>© 2026 Shivam Parmar. Navsari, Gujarat, India.</span><div class="fs"><a class="ul" href="https://www.linkedin.com/in/shivam-parmar-589566246" target="_blank" rel="noopener">LinkedIn</a><a class="ul" href="mailto:shivparmar2712@gmail.com">Email</a><a class="ul" href="tel:+917862836484">Phone</a></div><button id="top" type="button" aria-label="Back to top"><svg class="svgIcon" viewBox="0 0 384 512" aria-hidden="true"><path d="M214.6 41.4c-12.5-12.5-32.8-12.5-45.3 0l-160 160c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 141.2V448c0 17.7 14.3 32 32 32s32-14.3 32-32V141.2L329.4 246.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3l-160-160z"/></svg></button></div></footer></section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.263.1/dist/umd/lucide.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body></html>
