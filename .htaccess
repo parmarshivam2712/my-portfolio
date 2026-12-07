@@ -1,0 +1,8 @@
+Options -MultiViews
+RewriteEngine On
+
+# Clean route for projects page
+RewriteRule ^projects/?$ projects.html [L]
+
+# Clean routes for home sections
+RewriteRule ^(about|skills|work|experience|education|contact)/?$ index.html [L]
